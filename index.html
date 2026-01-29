@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simple Auth App</title>
+ 
+      <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  
+  <div class="box" id="signupBox">
+    <h2>Sign Up</h2>
+    <input type="email" id="signupEmail" placeholder="Email">
+    <input type="password" id="signupPassword" placeholder="Password (min 6 chars)">
+    <p class="error" id="signupError"></p>
+    <button onclick="signUp()">Sign Up</button>
+    <p class="link" onclick="showLogin()">Already have account? Login</p>
+  </div>
+
+  
+  <div class="box" id="loginBox" style="display:none">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPassword" placeholder="Password">
+    <p class="error" id="loginError"></p>
+    <button onclick="login()">Login</button>
+    <p class="link" onclick="showSignup()">Create new account</p>
+  </div>
+
+  <div class="box" id="dashboard" style="display:none">
+    <h2>Welcome User 🎉</h2>
+    <p>You are successfully logged in.</p>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
